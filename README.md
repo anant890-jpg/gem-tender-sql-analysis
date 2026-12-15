@@ -32,7 +32,7 @@ Relationships: `bids.tender_id -> tenders.tender_id`, `bids.vendor_id -> vendors
 
 ## Key findings (on this sample)
 - **7.7%** of tenders (23 of 300) were cancelled. 10 of them received no bids at all; the rest were cancelled after bidding.
-- **Civil Works** has the highest estimated value (about INR 1,307 lakh), while **Stationery** has the most tenders (45) at the lowest value.
+- **Civil Works** has the highest estimated value (about INR 1,307 lakh). **Stationery** has the most tenders (45) but one of the lowest values, and **Housekeeping Services** has the lowest value (about INR 743 lakh).
 - **Office Furniture** draws the fewest bids per tender (2.79), yet shows the highest savings (13.05%). Competition alone does not explain savings here.
 - Winning bids came in **about 10 to 13% below** estimated value across categories.
 - MSME and non-MSME vendors win at similar rates (27.0% vs 26.1%).
